@@ -1,0 +1,26 @@
+@charset "utf-8";
+
+.stylecolor{background-color: yellow; border: 1px solid black; width: 100px; height: 100px;}
+
+.row1{display: flex; justify-content: space-around; margin-bottom: 20px;}
+.mon1{display: flex; border: 2px solid red; width: 400px; justify-content: space-between; height: 400px;}
+.mon1 .left{width: 100px; height: 100px;}
+.mon1 .right {display: flex;}
+.mon1 .right div{width: 100px; height: 100px;}
+
+.mon2{width: 400px; height: 400px; border: 2px solid red; display: flex; flex-direction: column; }
+.mon2 .box2{align-self: center;}
+.mon2 .box3{align-self: flex-end;}
+
+.mon3 {display: flex; justify-content: center; width: 400px; height: 400px; border: 2px solid red;}
+.bigbox{position: relative; width: 200px; height: 200px; background-color: yellow; border: 1px solid black; }
+.smallbox{position: absolute;  left: 50px; top: 50px;}
+
+
+.mon4{width: 400px; height: 400px; border: 2px solid red;}
+.codomo{position: relative; left: 50px; top: -50px;}
+
+.mon5{width: 400px; height: 400px; border: 2px solid red; position: relative;}
+.boxbig5{width: 400px; height: 150px; background-color: black; position: absolute; bottom: 0; right: 0;}
+.box25{position: absolute; top: 0; right: 0;}
+.box35{position: absolute; bottom: 0; left: 0;}
